@@ -1,0 +1,38 @@
+{
+  "orders": [
+    {
+      "order_id": "ORD-55219",
+      "customer_id": "CUST-001",
+      "order_date": "2026-02-10T14:30:00Z",
+      "items": [
+        {
+          "product_id": "PROD-99",
+          "category": "Electronics",
+          "price": 299.99,
+          "quantity": 0
+        },
+        {
+          "product_id": "PROD-12",
+          "category": "Accessories",
+          "price": 15.50,
+          "quantity": 2
+        }
+      ],
+      "payment_method": "Credit Card"
+    },
+    {
+      "order_id": "ORD-55220",
+      "customer_id": "CUST-042",
+      "order_date": "2026-02-10T15:05:00Z",
+      "items": [
+        {
+          "product_id": "PROD-05",
+          "category": "Home & Garden",
+          "price": 45.00,
+          "quantity": 1
+        }
+      ],
+      "payment_method": "PayPal"
+    }
+  ]
+}
